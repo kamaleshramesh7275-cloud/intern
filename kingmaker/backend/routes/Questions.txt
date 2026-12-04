@@ -1,0 +1,13 @@
+1. What is MongoDB, and why is it called a NoSQL database?
+2. What is the difference between SQL and NoSQL databases?
+3. What is a Collection and a Document in MongoDB?
+4. What is Mongoose, and why do we use it in Node.js?
+5. What is a Schema in Mongoose?
+6. What is the difference between a Schema and a Model?
+7. What is the purpose of mongoose.connect()?
+8. What is MongoDB Atlas, and why do we use it?
+9. What is NoSQL Injection? Explain with a simple example.
+10. Why should we validate and sanitize user inputs before sending them to
+MongoDB?
+11. What is the purpose of the $ne operator in MongoDB?
+12. How do you perform basic CRUD operations using Mongoose?
